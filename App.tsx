@@ -1,11 +1,11 @@
 import { MotionConfig } from 'framer-motion';
-import HeroSection from './sections/HeroSection';
-import MarqueeSection from './sections/MarqueeSection';
-import AboutSection from './sections/AboutSection';
-import ServicesSection from './sections/ServicesSection';
-import ProjectsSection from './sections/ProjectsSection';
-import BackgroundSection from './sections/BackgroundSection';
-import ContactSection from './sections/ContactSection';
+import HeroSection from './src/sections/HeroSection';
+import MarqueeSection from './src/sections/MarqueeSection';
+import AboutSection from './src/sections/AboutSection';
+import ServicesSection from './src/sections/ServicesSection';
+import ProjectsSection from './src/sections/ProjectsSection';
+import BackgroundSection from './src/sections/BackgroundSection';
+import ContactSection from './src/sections/ContactSection';
 
 export default function App() {
   return (
